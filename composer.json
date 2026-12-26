@@ -1,0 +1,44 @@
+{
+    "name": "runresq/sensor-php",
+    "description": "RunRESQ sensor for PHP apps without Laravel: scrubs personal data inside the app before anything is sent.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://www.runresq.com",
+    "keywords": [
+        "php",
+        "runresq",
+        "exceptions",
+        "error-monitoring",
+        "sensor"
+    ],
+    "authors": [
+        {
+            "name": "RunRESQ",
+            "email": "support@runresq.com"
+        }
+    ],
+    "support": {
+        "email": "support@runresq.com"
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-ctype": "*",
+        "ext-curl": "*",
+        "ext-filter": "*",
+        "ext-mbstring": "*",
+        "composer-runtime-api": "^2.0"
+    },
+    "suggest": {
+        "codeigniter4/framework": "CodeIgniter 4: one line in app/Config/Exceptions.php reports the errors it catches",
+        "slim/slim": "Slim 4: one line after addErrorMiddleware() reports the errors it catches",
+        "symfony/framework-bundle": "Symfony: one line in config/bundles.php reports the errors it catches"
+    },
+    "bin": [
+        "bin/runresq-sensor"
+    ],
+    "autoload": {
+        "psr-4": {
+            "RunResq\\Php\\": "src/"
+        }
+    }
+}

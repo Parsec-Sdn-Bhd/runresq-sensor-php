@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace RunResq\Php\Core\Contracts;
+
+/**
+ * Where a scrubbed, wire-encoded event goes. The transport, ring buffer, backoff and drain implement this
+ * contract; this package ships none of them. An implementation may throw: the pipeline drops the event and counts it.
+ */
+interface Sink
+{
+    /** @param  array<string, mixed>  $event  one event of the ingest contract's batch */
+    public function deliver(array $event): void;
+}

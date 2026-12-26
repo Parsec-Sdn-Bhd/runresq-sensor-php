@@ -1,0 +1,9 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+// Composer's `vendor/bin` proxy sets the autoloader's path; run directly, the package is in <app>/vendor/runresq/sensor-php.
+require $GLOBALS['_composer_autoload_path'] ?? __DIR__.'/../../../autoload.php';
+
+exit(RunResq\Php\Cli::run($argv));
